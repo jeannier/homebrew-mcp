@@ -1,4 +1,5 @@
 # Homebrew MCP Python Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/jeannier/homebrew-mcp)](https://archestra.ai/mcp-catalog/jeannier__homebrew-mcp)
 
 A Model Context Protocol (MCP) server for Homebrew package management **on macOS**, designed for seamless integration with Claude Desktop and other MCP-compatible clients.
 
