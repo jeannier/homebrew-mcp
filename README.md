@@ -30,6 +30,10 @@ A Model Context Protocol (MCP) server for Homebrew package management **on macOS
 
 ---
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/jeannier-homebrew-mcp).
+
 ## Installation
 
 1. **Clone this repository:**
